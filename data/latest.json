@@ -144,7 +144,7 @@
   "u": "low reliability",
   "z": "not applicable"
  },
- "generated_at": "2026-12-17T20:45Z",
+ "generated_at": "2026-12-18T20:47Z",
  "sources": {
   "eurostat": {
    "abroad": {
@@ -1412,135 +1412,135 @@
    "amount": 100000,
    "checks": [
     {
-     "detail": "64 working days from 21 Sep 2026: CZK, DKK, HUF, PLN, RON, SEK",
+     "detail": "65 working days from 21 Sep 2026: CZK, DKK, HUF, PLN, RON, SEK",
      "ok": true,
-     "text": "ECB rates to 17 Dec 2026; all 6 non-euro currencies"
+     "text": "ECB rates to 18 Dec 2026; all 6 non-euro currencies"
     },
     {
      "ok": true,
      "text": "No one-day move over 10% (a sign of a bad feed)"
     }
    ],
-   "days": 64,
+   "days": 65,
    "first": "2026-09-21",
    "fresh": true,
-   "latest": "2026-12-17",
+   "latest": "2026-12-18",
    "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "per_amount": {
     "CZK": {
      "GBP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 3534.4013144382834,
       "low": 3407.627982867632,
-      "now": 3423.065931822821,
+      "now": 3414.204081632653,
       "range_pct": 3.720280858357298
      },
      "USD": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 4718.298291721419,
       "low": 4365.594029120274,
-      "now": 4372.729128393549,
+      "now": 4368.9795918367345,
       "range_pct": 8.079181441253251
      }
     },
     "DKK": {
      "GBP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 11510.266871781152,
       "low": 11143.369367440864,
-      "now": 11215.923379437652,
+      "now": 11189.469741559205,
       "range_pct": 3.2925185573790947
      },
      "USD": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 15370.209350545114,
       "low": 14318.200058856579,
-      "now": 14327.563605232886,
+      "now": 14318.58312376264,
       "range_pct": 7.347357121454737
      }
     },
     "EUR": {
      "GBP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 86045.0,
       "low": 83290.0,
-      "now": 83848.0,
+      "now": 83648.0,
       "range_pct": 3.307720014407492
      },
      "USD": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 114900.0,
       "low": 107040.0,
-      "now": 107110.0,
+      "now": 107040.0,
       "range_pct": 7.343049327354261
      }
     },
     "HUF": {
      "GBP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 237.23657281929312,
       "low": 224.16008566456966,
-      "now": 229.29337125355502,
+      "now": 228.7339349193328,
       "range_pct": 5.83354842855072
      },
      "USD": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 317.05298013245033,
       "low": 291.2811581582671,
-      "now": 292.9063662218333,
+      "now": 292.6989335520919,
       "range_pct": 8.847747700927558
      }
     },
     "PLN": {
      "GBP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 19728.610855565777,
       "low": 18661.15333035315,
-      "now": 18814.764950072928,
+      "now": 18846.85577811324,
       "range_pct": 5.720211962871353
      },
      "USD": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 26395.589248793938,
       "low": 23955.41928697715,
-      "now": 24034.556266128126,
+      "now": 24117.34222562693,
       "range_pct": 10.186296188701375
      }
     },
     "RON": {
      "GBP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 16307.211219558418,
       "low": 15576.26865113496,
-      "now": 15674.867269872131,
+      "now": 15636.016972914367,
       "range_pct": 4.692667960437351
      },
      "USD": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 21824.605390620545,
-      "low": 20018.32769164594,
-      "now": 20023.5549241008,
-      "range_pct": 9.023119846961054
+      "low": 20008.598613006336,
+      "now": 20008.598613006336,
+      "range_pct": 9.076131780832155
      }
     },
     "SEK": {
      "GBP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 7634.619776204613,
       "low": 7375.402106376415,
-      "now": 7396.938820519606,
+      "now": 7413.631126473456,
       "range_pct": 3.5146242345768677
      },
      "USD": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "high": 10269.053391421645,
       "low": 9415.490170207153,
-      "now": 9449.075911958009,
+      "now": 9486.838606753523,
       "range_pct": 9.065520815000887
      }
     }
    },
-   "pulled_at": "2026-12-17T20:45Z"
+   "pulled_at": "2026-12-18T20:47Z"
   },
   "vat": {
    "checks": [
@@ -1562,7 +1562,7 @@
      "text": "Rate changes since 2023 confirmed in the EU database (5)"
     }
    ],
-   "fresh": true,
+   "fresh": false,
    "open_list_page": "https://github.com/ibericode/vat-rates",
    "pulled_at": "2026-12-17T20:45Z",
    "rates": {
@@ -1733,6 +1733,7 @@
   }
  },
  "warnings": [
-  "Today's Eurostat update failed (Population aged 16-74 for Austria in 2026 is incomplete (0 of 59 ages)). Showing the last good Eurostat data, pulled 2026-12-16T23:15Z."
+  "Today's Eurostat update failed (Population aged 16-74 for Austria in 2026 is incomplete (0 of 59 ages)). Showing the last good Eurostat data, pulled 2026-12-16T23:15Z.",
+  "Today's VAT update failed (could not reach https://ec.europa.eu/taxation_customs/tedb/ws/ (HTTP Error 307: Temporary Redirect)). Showing the last good VAT data, pulled 2026-12-17T20:45Z."
  ]
 }
