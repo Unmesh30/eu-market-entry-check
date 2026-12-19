@@ -144,7 +144,7 @@
   "u": "low reliability",
   "z": "not applicable"
  },
- "generated_at": "2026-12-18T20:47Z",
+ "generated_at": "2026-12-19T19:57Z",
  "sources": {
   "eurostat": {
    "abroad": {
@@ -1540,7 +1540,7 @@
      }
     }
    },
-   "pulled_at": "2026-12-18T20:47Z"
+   "pulled_at": "2026-12-19T19:57Z"
   },
   "vat": {
    "checks": [
@@ -1562,9 +1562,9 @@
      "text": "Rate changes since 2023 confirmed in the EU database (5)"
     }
    ],
-   "fresh": false,
+   "fresh": true,
    "open_list_page": "https://github.com/ibericode/vat-rates",
-   "pulled_at": "2026-12-17T20:45Z",
+   "pulled_at": "2026-12-19T19:57Z",
    "rates": {
     "AT": {
      "change": null,
@@ -1733,7 +1733,6 @@
   }
  },
  "warnings": [
-  "Today's Eurostat update failed (Population aged 16-74 for Austria in 2026 is incomplete (0 of 59 ages)). Showing the last good Eurostat data, pulled 2026-12-16T23:15Z.",
-  "Today's VAT update failed (could not reach https://ec.europa.eu/taxation_customs/tedb/ws/ (HTTP Error 307: Temporary Redirect)). Showing the last good VAT data, pulled 2026-12-17T20:45Z."
+  "Today's Eurostat update failed (Population aged 16-74 for Austria in 2026 is incomplete (0 of 59 ages)). Showing the last good Eurostat data, pulled 2026-12-16T23:15Z."
  ]
 }
