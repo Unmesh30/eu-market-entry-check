@@ -144,7 +144,7 @@
   "u": "low reliability",
   "z": "not applicable"
  },
- "generated_at": "2026-12-24T21:29Z",
+ "generated_at": "2026-12-25T21:35Z",
  "sources": {
   "eurostat": {
    "abroad": {
@@ -1540,7 +1540,7 @@
      }
     }
    },
-   "pulled_at": "2026-12-24T21:29Z"
+   "pulled_at": "2026-12-25T21:35Z"
   },
   "vat": {
    "checks": [
@@ -1564,7 +1564,7 @@
    ],
    "fresh": true,
    "open_list_page": "https://github.com/ibericode/vat-rates",
-   "pulled_at": "2026-12-24T21:29Z",
+   "pulled_at": "2026-12-25T21:35Z",
    "rates": {
     "AT": {
      "change": null,
